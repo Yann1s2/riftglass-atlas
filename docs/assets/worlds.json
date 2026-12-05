@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Vespera",
+    "slug": "vespera",
+    "kind": "Ferric",
+    "family": 0,
+    "palette": [
+      "122e39",
+      "285558",
+      "b87549",
+      "f3d6ad"
+    ],
+    "haze": "ffc696",
+    "ring": 0.33,
+    "notes": "Copper highlands rise through dark mineral seas. A bright ring of silicate dust cuts across the equator.",
+    "id": "RG\u2013001"
+  },
+  {
+    "name": "Nacre",
+    "slug": "nacre",
+    "kind": "Pelagic",
+    "family": 1,
+    "palette": [
+      "092537",
+      "145068",
+      "56a8a2",
+      "e8edce"
+    ],
+    "haze": "aae6ed",
+    "ring": 0,
+    "notes": "Shallow jade shelves trace the margins of an immense ocean. The pale seams are drowned volcanic arcs.",
+    "id": "RG\u2013002"
+  },
+  {
+    "name": "Cauter",
+    "slug": "cauter",
+    "kind": "Volcanic",
+    "family": 2,
+    "palette": [
+      "191523",
+      "353041",
+      "745044",
+      "e8a15b"
+    ],
+    "haze": "ff8853",
+    "ring": 0,
+    "notes": "Basalt rafts drift over a restless mantle. Thermal imaging reveals the youngest fissures.",
+    "id": "RG\u2013003"
+  },
+  {
+    "name": "Iskra",
+    "slug": "iskra",
+    "kind": "Glacial",
+    "family": 3,
+    "palette": [
+      "162644",
+      "486b8c",
+      "92c9d9",
+      "f4f1df"
+    ],
+    "haze": "c0deff",
+    "ring": 0,
+    "notes": "Folded ice plates raft across an indigo crust. Their collision margins catch the last light.",
+    "id": "RG\u2013004"
+  },
+  {
+    "name": "Serein",
+    "slug": "serein",
+    "kind": "Aeolian",
+    "family": 4,
+    "palette": [
+      "302832",
+      "775348",
+      "d1a579",
+      "f3dcb3"
+    ],
+    "haze": "ffcda3",
+    "ring": -0.22,
+    "notes": "An ochre dust belt circles a field of migrating dunes. Exposed rock survives on the highest mesas.",
+    "id": "RG\u2013005"
+  },
+  {
+    "name": "Orison",
+    "slug": "orison",
+    "kind": "Karst",
+    "family": 5,
+    "palette": [
+      "122e26",
+      "3d6247",
+      "93a979",
+      "e8dbb3"
+    ],
+    "haze": "d1e7a7",
+    "ring": 0,
+    "notes": "Rain has dissolved a labyrinth of limestone basins. Green mineral staining follows underground springs.",
+    "id": "RG\u2013006"
+  },
+  {
+    "name": "Thalassa",
+    "slug": "thalassa",
+    "kind": "Pelagic",
+    "family": 1,
+    "palette": [
+      "101e42",
+      "254c83",
+      "638fa0",
+      "dddbb5"
+    ],
+    "haze": "9fc9ec",
+    "ring": 0.47,
+    "notes": "A deep cobalt ocean encircles chalk-blue archipelagos. Thin orbital debris casts a moving shadow.",
+    "id": "RG\u2013007"
+  },
+  {
+    "name": "Morrow",
+    "slug": "morrow",
+    "kind": "Ferric",
+    "family": 0,
+    "palette": [
+      "25202f",
+      "514052",
+      "ac7166",
+      "e7bd97"
+    ],
+    "haze": "e7b2a3",
+    "ring": 0,
+    "notes": "Violet iron oxides darken the plains. Alternating terraces record the retreat of ancient lakes.",
+    "id": "RG\u2013008"
+  },
+  {
+    "name": "Brumal",
+    "slug": "brumal",
+    "kind": "Glacial",
+    "family": 3,
+    "palette": [
+      "132c37",
+      "30626c",
+      "94b5ae",
+      "eff0d6"
+    ],
+    "haze": "aee1d9",
+    "ring": 0,
+    "notes": "Buried ridges divide a wind-polished ice sheet. Sea-green shadows fill the deeper fractures.",
+    "id": "RG\u2013009"
+  },
+  {
+    "name": "Pyra",
+    "slug": "pyra",
+    "kind": "Volcanic",
+    "family": 2,
+    "palette": [
+      "211d22",
+      "414141",
+      "9b4d36",
+      "ffcc75"
+    ],
+    "haze": "ff9659",
+    "ring": -0.39,
+    "notes": "Orange vents feed a chain of shield volcanoes. Ash drifts into the lee of the largest cones.",
+    "id": "RG\u2013010"
+  },
+  {
+    "name": "Saffra",
+    "slug": "saffra",
+    "kind": "Aeolian",
+    "family": 4,
+    "palette": [
+      "312332",
+      "8c463e",
+      "dd9652",
+      "f9d99c"
+    ],
+    "haze": "ffcb8c",
+    "ring": 0,
+    "notes": "Amber sand spills over rust-red escarpments. Long dune trains change direction at the basin rims.",
+    "id": "RG\u2013011"
+  },
+  {
+    "name": "Oolite",
+    "slug": "oolite",
+    "kind": "Karst",
+    "family": 5,
+    "palette": [
+      "24303a",
+      "475156",
+      "b1a18d",
+      "f1dec3"
+    ],
+    "haze": "dfdbbd",
+    "ring": 0,
+    "notes": "Warm stone platforms step down into slate-colored sinkholes. Mineral terraces gather around their edges.",
+    "id": "RG\u2013012"
+  },
+  {
+    "name": "Viridia",
+    "slug": "viridia",
+    "kind": "Karst",
+    "family": 5,
+    "palette": [
+      "132d31",
+      "24625c",
+      "86aa75",
+      "e3d693"
+    ],
+    "haze": "a9dfb6",
+    "ring": 0.26,
+    "notes": "Verdigris fans stain a chain of uplifted plateaus. Rocky debris sketches a broken arc above them.",
+    "id": "RG\u2013013"
+  },
+  {
+    "name": "Umbrielis",
+    "slug": "umbrielis",
+    "kind": "Ferric",
+    "family": 0,
+    "palette": [
+      "171c31",
+      "373a5a",
+      "837594",
+      "d3bcbb"
+    ],
+    "haze": "c9bdff",
+    "ring": 0,
+    "notes": "A field of lavender scarps crosses a nearly black plain. Cool ejecta mark the most recent impacts.",
+    "id": "RG\u2013014"
+  },
+  {
+    "name": "Tarn",
+    "slug": "tarn",
+    "kind": "Pelagic",
+    "family": 1,
+    "palette": [
+      "172e38",
+      "285158",
+      "778d72",
+      "d1c49b"
+    ],
+    "haze": "c0d6be",
+    "ring": 0,
+    "notes": "Dark brine gathers between low island chains. The shallowest water takes on a muted olive hue.",
+    "id": "RG\u2013015"
+  },
+  {
+    "name": "Rime",
+    "slug": "rime",
+    "kind": "Glacial",
+    "family": 3,
+    "palette": [
+      "22223b",
+      "545570",
+      "aaa0bb",
+      "f0dfe4"
+    ],
+    "haze": "d7c8fa",
+    "ring": -0.45,
+    "notes": "Rose-colored ice buckles over older plates. Fine ring dust glows above the dusk hemisphere.",
+    "id": "RG\u2013016"
+  },
+  {
+    "name": "Fumar",
+    "slug": "fumar",
+    "kind": "Volcanic",
+    "family": 2,
+    "palette": [
+      "21212a",
+      "484649",
+      "9f7452",
+      "e8c480"
+    ],
+    "haze": "ffc085",
+    "ring": 0,
+    "notes": "Sulfur gathers along caldera rims. The hottest ground lies in narrow channels between old lava flows.",
+    "id": "RG\u2013017"
+  },
+  {
+    "name": "Halcyon",
+    "slug": "halcyon",
+    "kind": "Aeolian",
+    "family": 4,
+    "palette": [
+      "27303d",
+      "5b6463",
+      "b3a68a",
+      "e8dec0"
+    ],
+    "haze": "e3dbc1",
+    "ring": 0,
+    "notes": "Bands of grey dust wrap around an arid world. Pale sandstone shows through where the wind scours the crust.",
+    "id": "RG\u2013018"
+  }
+]

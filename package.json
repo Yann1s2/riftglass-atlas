@@ -1,0 +1,7 @@
+{
+  "name": "riftglass-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": { "bake": "node tools/bake.mjs" },
+  "devDependencies": { "playwright": "1.58.2" }
+}

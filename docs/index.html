@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a131c">
+  <meta name="description" content="Explore eighteen fictional planets in a hands-on HLSL orbital observatory.">
+  <title>Riftglass Atlas · Orbital Observatory</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='13' fill='%230b1520'/%3E%3Ccircle cx='30' cy='30' r='12' fill='%23ffb77e'/%3E%3Cellipse cx='30' cy='30' rx='24' ry='7' fill='none' stroke='%23ffb77e' stroke-width='3' transform='rotate(-24 30 30)'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<header><div class="brand"><span class="sigil" aria-hidden="true"></span>Riftglass <i>Atlas</i></div><span class="header-rule"></span><span class="micro mast">Orbital observatory</span><a class="source" href="https://github.com/Yann1s2/riftglass-atlas">Source ↗</a></header>
+<main>
+  <section class="observation" aria-label="Orbital observatory">
+    <div class="instrument">
+      <div class="view-top"><span class="micro"><b class="led"></b> <span id="feed">Orbital view</span></span><button id="capture" title="Download the current view as a PNG">Capture ↗</button></div>
+      <canvas id="sky" tabindex="0" aria-label="Planet viewer. Drag to orbit, or focus and use the arrow keys."></canvas>
+      <div id="status" role="status">Connecting to observatory…</div>
+      <div class="view-bottom"><span class="micro" id="coordinates"></span><span class="micro hint">Drag to orbit</span></div>
+    </div>
+    <aside>
+      <div class="eyeline"><span class="micro" id="designation">Survey plate</span><div class="spacer"></div><button class="step" id="prev" aria-label="Previous world">←</button><button class="step" id="next" aria-label="Next world">→</button></div>
+      <h1 id="name">Vespera</h1>
+      <div class="type" id="type"></div><p class="notes" id="notes"></p>
+      <div class="settings">
+        <span class="micro label">Sensor channel</span>
+        <div class="sensor" aria-label="Sensor channel"><button data-channel="0" aria-pressed="true">Optical</button><button data-channel="1" aria-pressed="false">Relief</button><button data-channel="2" aria-pressed="false">Thermal</button></div>
+        <label for="sun">Sun angle <output id="sun-value" for="sun">−46°</output></label>
+        <input type="range" id="sun" min="-180" max="180" value="-46">
+        <label for="zoom">Magnification <output id="zoom-value" for="zoom">1.00×</output></label>
+        <input type="range" id="zoom" min="65" max="160" value="100">
+        <div class="actions"><button id="pause" aria-pressed="false">Pause orbit</button><button id="projection" aria-pressed="false">Surface map</button></div>
+      </div>
+    </aside>
+  </section>
+  <section class="collection" aria-label="World catalogue">
+    <div class="collection-head"><div><span class="micro label">Field index</span><h2>World catalogue</h2></div><span class="count" id="total"></span></div>
+    <div id="catalogue"></div>
+  </section>
+</main>
+<footer><span>Riftglass Atlas</span><span>Procedural planetary surveys · HLSL</span></footer>
+<script type="module" src="atlas.js"></script>
+</body></html>
